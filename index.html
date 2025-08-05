@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocoBurguer</title>
+    <style>
+     body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background-color: #d62828;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f77f00;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            width: 100%;
+            height: 300px;
+            background-image: url('https://images.unsplash.com/photo-1606755962773-bf6a4b36ecbe');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #d62828;
+            text-align: center;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid #ccc;
+            width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            margin: 0 0 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LocoBurguer 🍔</h1>
+    <p>O sabor mais loco da cidade!</p>
+</header>
+
+<nav>
+    <a href="#menu">Cardápio</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<div class="banner"></div>
+
+<div class="container" id="menu">
+    <h2>Nosso Cardápio</h2>
+    <div class="menu">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger Loko">
+            <div class="card-content">
+                <h3>Dersao loco</h3>
+                <p>Pão, carne 180g, queijo cheddar e molho especial.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Double Burger">
+            <div class="card-content">
+                <h3>Thurs Pipoca</h3>
+                <p>2 carnes, bacon, queijo duplo, alface e molho da casa.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCiy4J738vbUfg2WV3t8B5vvZQxmE25pP23w&s" alt="Veggie Burger">
+            <div class="card-content">
+                <h3>Melos's Burguer</h3>
+                <p>Hambúrguer vegetariano, salada e maionese vegana.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="sobre">
+    <h2>Sobre Nós</h2>
+    <p style="text-align: center;">
+        Fundada em 2020, a LokoBurguer nasceu com a missão de trazer os hambúrgueres mais saborosos, artesanais e **lokos** da cidade! Usamos ingredientes frescos e carnes selecionadas para garantir a melhor experiência para nossos clientes.
+    </p>
+</div>
+
+<div class="container" id="contato">
+    <h2>Contato</h2>
+    <p style="text-align: center;">
+        📍 Rua dos Hambúrgueres, 123 - Centro <br>
+        📞 (11) 99999-9999 <br>
+        📧 contato@locoburguer.com
+    </p>
+</div>
+
+<footer>
+    <p>&copy; 2025 LocoBurguer - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
